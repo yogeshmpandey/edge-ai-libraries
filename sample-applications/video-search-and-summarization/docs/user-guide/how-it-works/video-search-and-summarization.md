@@ -1,6 +1,6 @@
 # Video Search and Summarization
 
-The combined Video Search and Summarization mode uses all the components of the Video Search and Summarization application.
+The `Unified UI` mode uses all the components of the Video Search and Summarization application.
 
 ![System Architecture Diagram](../_assets/TEAI_VideoSearchSumm.drawio.svg)\
 \*Figure 1: Architecture of Video Search and Summarization sample application
@@ -14,7 +14,7 @@ The combined sample application:
 
 ## Pipeline Components
 
-The following are the components of the Video Search and Summarization pipeline. The combined mode uses components across the Video Search mode and the Video Summarization mode:
+The following are the components of the Video Search and Summarization pipeline. The `Unified UI` mode uses components across the `Search` mode and the `Summary` mode:
 
 1. **Video Search and Summarization UI**: You can use the reference UI to interact with the Video Search and Summarization application, including uploading videos, searching, and viewing summaries.
 
@@ -108,7 +108,7 @@ The application flow involves the following steps for both search indexing and s
 - Explain how it contributes to the application and its benefits.
 -->
 
-The key components of Video Search and Summarization mode are as follows:
+The key components of `Unified UI` mode are as follows:
 
 1. **Intel's Edge AI Inference microservices**:
    - **What it is**: Inference microservices are the VLM, LLM, audio transcription, and multimodal embedding microservices that run the chosen models optimally on the hardware.
@@ -151,7 +151,7 @@ The key components of Video Search and Summarization mode are as follows:
 
 ## Extensibility
 
-The Video Search and Summarization mode is modular and allows you to:
+The `Unified UI` mode is modular and allows you to:
 
 1. **Change inference microservices**:
 

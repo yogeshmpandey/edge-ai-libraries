@@ -236,9 +236,9 @@ The container sees models under `/home/pipeline-server/models` because compose m
 For a generic YOLO model supported by the model-download Ultralytics plugin:
 
 1. Set `OD_MODEL_NAME` to the generic model id. YOLO-World ids are not
-   supported and `setup.sh` falls back to `yolov8l`.
+   supported and `scripts/deploy.sh` falls back to `yolov8l`.
 2. Source the desired summary-capable setup mode. Before Compose starts,
-   `setup.sh` uses the model-download REST API and writes the IR under
+   `scripts/deploy.sh` uses the model-download REST API and writes the IR under
    `ov_models/object-detection/ultralytics/public/<model>/FP32/`.
 3. Setup derives `EVAM_DETECTION_MODEL` and
    `EVAM_DETECTION_MODEL_PATH=/home/pipeline-server/models/object-detection/ultralytics/public/<model>/FP32/<model>.xml`.
@@ -249,7 +249,7 @@ For an already converted custom OpenVINO IR:
    `ov_models/object-detection/ultralytics/public/<custom-id>/FP32/<custom-id>.xml`
    and `.bin`.
 2. Set `OD_MODEL_NAME=<custom-id>` before deployment. Because both expected
-   files already exist, `setup.sh` skips model-download and derives the matching
+   files already exist, `scripts/deploy.sh` skips model-download and derives the matching
    `EVAM_DETECTION_MODEL` and in-container path. Directly exporting those EVAM
    variables does not work because setup currently recomputes them.
 

@@ -11,7 +11,7 @@
         "Recommends increasing sampling.chunkDuration above the UI default of 8 seconds to reduce the number of chunks, and identifies the UI field as NumberInput id=chunkDuration with a UI minimum of 2 seconds.",
         "Recommends reducing sampling.samplingFrame from the default 8 (UI label Frame per chunk, NumberInput id=sampleFrame, UI minimum 2) because EVAM receives it as parameters.frame and more frames increase VLM work and payload size.",
         "Recommends keeping sampling.frameOverlap at the default 0 unless boundary misses matter, and notes it is set in the UI advanced field NumberInput id=overrideMultiFrame and duplicates frames across adjacent captioning windows when increased.",
-        "Explains that sampling.multiFrame must equal sampling.samplingFrame + sampling.frameOverlap and must stay within the server maximum MULTI_FRAME_COUNT, which defaults to 12 in setup.sh/chart values (with some OVMS paths using 6).",
+        "Explains that sampling.multiFrame must equal sampling.samplingFrame + sampling.frameOverlap and must stay within the server maximum MULTI_FRAME_COUNT, which defaults to 12 in scripts/deploy.sh/chart values (with some OVMS paths using 6).",
         "Mentions optional audio cost controls: omit audio.audioModel to skip transcription when audio is irrelevant, and/or disable audio.useFullTranscriptSummary or PRODUCE_FINAL_SUMMARY because AUDIO_USE_FULL_TRANSCRIPT_SUMMARY and PRODUCE_FINAL_SUMMARY both default to true and add extra downstream work."
       ]
     },
